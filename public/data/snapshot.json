@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1",
- "generatedAt": "2026-12-02T09:29:35.974Z",
+ "generatedAt": "2026-12-02T18:10:14.919Z",
  "algorithmVersion": "1.7.0-porcino",
  "referenceDate": "2026-12-02",
  "zones": [
@@ -219,9 +219,9 @@
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
      "rainMm": 0,
-     "tMinC": -1.1,
-     "tMaxC": 4.5,
-     "windMs": 1.4444444444444444
+     "tMinC": -1.7,
+     "tMaxC": 5.1,
+     "windMs": 1.4166666666666665
     },
     {
      "date": "2026-12-03",
@@ -232,9 +232,9 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 1.7,
-     "tMaxC": 7.1,
-     "windMs": 1.1388888888888888
+     "tMinC": 1.9,
+     "tMaxC": 7.2,
+     "windMs": 0.9444444444444444
     },
     {
      "date": "2026-12-04",
@@ -245,9 +245,9 @@
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 3.5,
-     "tMaxC": 8.4,
-     "windMs": 1.5277777777777777
+     "tMinC": 2.4,
+     "tMaxC": 8.3,
+     "windMs": 1.75
     },
     {
      "date": "2026-12-05",
@@ -258,9 +258,9 @@
      "forecastCertainty": 53,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 1,
-     "tMaxC": 8.3,
-     "windMs": 2
+     "tMinC": 0.4,
+     "tMaxC": 7.5,
+     "windMs": 2.694444444444444
     },
     {
      "date": "2026-12-06",
@@ -271,9 +271,9 @@
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.3,
-     "tMaxC": 3.7,
-     "windMs": 4.25
+     "tMinC": -0.7,
+     "tMaxC": 4,
+     "windMs": 4.305555555555555
     },
     {
      "date": "2026-12-07",
@@ -284,9 +284,9 @@
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -2.5,
-     "tMaxC": 3.3,
-     "windMs": 2.5
+     "tMinC": -1.7,
+     "tMaxC": 3.5,
+     "windMs": 1.8333333333333333
     },
     {
      "date": "2026-12-08",
@@ -323,16 +323,16 @@
     "rain26d": 291.74392672006826,
     "effectiveWaterMm": 190.9,
     "initialDeficitMm": 0,
-    "et0_7d": 5.4399999999999995,
-    "et0_14d": 13.28,
+    "et0_7d": 5.449999999999999,
+    "et0_14d": 13.29,
     "tMean20d": 7.319298038805968,
     "tMinWindow": -2.5076608760162276,
     "tMaxWindow": 15.881189496246954,
-    "soilTemperatureMean": 4.960714285714286,
-    "soilMoisture": 0.35741666666666677,
-    "vpdMean7d": 0.14422619047619048,
-    "windMean7d": 3.5873015873015874,
-    "humidityMean7d": 81.92261904761905
+    "soilTemperatureMean": 4.955952380952381,
+    "soilMoisture": 0.3561666666666666,
+    "vpdMean7d": 0.14654761904761907,
+    "windMean7d": 3.5833333333333335,
+    "humidityMean7d": 81.64285714285714
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -396,7 +396,7 @@
      "key": "penalty.vpd",
      "label": "Aria secca (VPD)",
      "contribution": 0,
-     "value": "VPD medio 7 giorni 0.14 kPa",
+     "value": "VPD medio 7 giorni 0.15 kPa",
      "provenance": "calibrate"
     },
     {
@@ -647,7 +647,7 @@
    "forecastCertainty": 92.4,
    "label": "condizioni sfavorevoli",
    "limitingFactor": "Temperatura",
-   "development": -1.5,
+   "development": -1.4,
    "series": [
     {
      "date": "2026-11-18",
@@ -841,7 +841,7 @@
      "provenance": "MODELLED",
      "rainMm": 0,
      "tMinC": -2.1,
-     "tMaxC": 3.7,
+     "tMaxC": 4.3,
      "windMs": 3
     },
     {
@@ -853,9 +853,9 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 0.2,
-     "tMaxC": 9.7,
-     "windMs": 2.3333333333333335
+     "tMinC": 0.6,
+     "tMaxC": 10.4,
+     "windMs": 2.361111111111111
     },
     {
      "date": "2026-12-04",
@@ -867,7 +867,7 @@
      "provenance": "FORECAST",
      "rainMm": 0,
      "tMinC": 3.1,
-     "tMaxC": 9.9,
+     "tMaxC": 9.1,
      "windMs": 2.5833333333333335
     },
     {
@@ -880,21 +880,21 @@
      "provenance": "FORECAST",
      "rainMm": 0,
      "tMinC": 3,
-     "tMaxC": 8.3,
-     "windMs": 3.3888888888888884
+     "tMaxC": 7.8,
+     "windMs": 3.8055555555555554
     },
     {
      "date": "2026-12-06",
-     "mpi": 0.6,
-     "mpiRaw": 0.6,
+     "mpi": 0.7,
+     "mpiRaw": 0.7,
      "confidence": 32.4,
      "dataQuality": 74.3,
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -0.9,
-     "tMaxC": 3,
-     "windMs": 3.638888888888889
+     "tMinC": 0.5,
+     "tMaxC": 3.5,
+     "windMs": 3.861111111111111
     },
     {
      "date": "2026-12-07",
@@ -906,13 +906,13 @@
      "provenance": "FORECAST",
      "rainMm": 0,
      "tMinC": -2.5,
-     "tMaxC": 1.7,
-     "windMs": 2.4444444444444446
+     "tMaxC": 3.5,
+     "windMs": 2.7777777777777777
     },
     {
      "date": "2026-12-08",
-     "mpi": 0.3,
-     "mpiRaw": 0.3,
+     "mpi": 0.4,
+     "mpiRaw": 0.4,
      "confidence": 22.6,
      "dataQuality": 74.3,
      "forecastCertainty": 31.2,
@@ -924,8 +924,8 @@
     },
     {
      "date": "2026-12-09",
-     "mpi": 0.2,
-     "mpiRaw": 0.2,
+     "mpi": 0.3,
+     "mpiRaw": 0.3,
      "confidence": 19,
      "dataQuality": 74.3,
      "forecastCertainty": 26.3,
@@ -942,18 +942,18 @@
     "rain7d": 37.878795203389956,
     "rain14d": 87.3268555079037,
     "rain26d": 290.77909759650436,
-    "effectiveWaterMm": 208,
+    "effectiveWaterMm": 207.8,
     "initialDeficitMm": 0,
-    "et0_7d": 4.85,
-    "et0_14d": 9.83,
-    "tMean20d": 6.345246329079862,
+    "et0_7d": 4.909999999999999,
+    "et0_14d": 9.89,
+    "tMean20d": 6.360246329079862,
     "tMinWindow": -2.919661146882473,
     "tMaxWindow": 13.816514638535146,
-    "soilTemperatureMean": 3.408333333333334,
-    "soilMoisture": 0.3794999999999999,
-    "vpdMean7d": 0.12464285714285715,
+    "soilTemperatureMean": 3.4041666666666677,
+    "soilMoisture": 0.37933333333333313,
+    "vpdMean7d": 0.12904761904761905,
     "windMean7d": 4.523809523809524,
-    "humidityMean7d": 82.63690476190477
+    "humidityMean7d": 82.16666666666666
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -961,13 +961,13 @@
      "key": "thermal",
      "label": "Temperatura",
      "contribution": -11.2,
-     "value": "6.3 °C di media su 20 giorni, contro un ottimo di 15.0 °C",
+     "value": "6.4 °C di media su 20 giorni, contro un ottimo di 15.0 °C",
      "provenance": "calibrate"
     },
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -6.4,
+     "contribution": -6.5,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -1017,14 +1017,14 @@
      "key": "penalty.vpd",
      "label": "Aria secca (VPD)",
      "contribution": 0,
-     "value": "VPD medio 7 giorni 0.12 kPa",
+     "value": "VPD medio 7 giorni 0.13 kPa",
      "provenance": "calibrate"
     },
     {
      "key": "penalty.heatShock",
      "label": "Impennata di caldo",
      "contribution": 0,
-     "value": "massima salita di 5.2 °C sopra la media del periodo, soglia 8 °C",
+     "value": "massima salita di 5.1 °C sopra la media del periodo, soglia 8 °C",
      "provenance": "sourced",
      "source": "Salerni E., Paoli L., Perini C. (2023), Combined impact of forest management and climate change on Boletus edulis productivity. Italian Journal of Mycology 52(1): 76-88. https://doi.org/10.6092/issn.2531-7342/16464 - monitoraggio 2000-2002 in rimboschimenti di Abies alba sul Monte Amiata, Abbadia San Salvatore (SI), 1050 m s.l.m."
     },
@@ -1438,7 +1438,7 @@
      "provenance": "MODELLED",
      "rainMm": 0,
      "tMinC": -0.2,
-     "tMaxC": 7.2,
+     "tMaxC": 7.6,
      "windMs": 2.861111111111111
     },
     {
@@ -1450,9 +1450,9 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 3.6,
-     "tMaxC": 8.2,
-     "windMs": 2.138888888888889
+     "tMinC": 4,
+     "tMaxC": 8.7,
+     "windMs": 1.972222222222222
     },
     {
      "date": "2026-12-04",
@@ -1463,9 +1463,9 @@
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 3.7,
-     "tMaxC": 9.4,
-     "windMs": 1.8333333333333333
+     "tMinC": 3.2,
+     "tMaxC": 10.7,
+     "windMs": 2.0833333333333335
     },
     {
      "date": "2026-12-05",
@@ -1476,9 +1476,9 @@
      "forecastCertainty": 53,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 3.1,
-     "tMaxC": 8.5,
-     "windMs": 3.333333333333333
+     "tMinC": 2.9,
+     "tMaxC": 8.1,
+     "windMs": 3.75
     },
     {
      "date": "2026-12-06",
@@ -1489,9 +1489,9 @@
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.6,
+     "tMinC": 0.3,
      "tMaxC": 3.3,
-     "windMs": 4.25
+     "windMs": 4.111111111111112
     },
     {
      "date": "2026-12-07",
@@ -1503,8 +1503,8 @@
      "provenance": "FORECAST",
      "rainMm": 0,
      "tMinC": -4.3,
-     "tMaxC": 2.5,
-     "windMs": 2.7777777777777777
+     "tMaxC": 3.4,
+     "windMs": 2.4166666666666665
     },
     {
      "date": "2026-12-08",
@@ -1521,8 +1521,8 @@
     },
     {
      "date": "2026-12-09",
-     "mpi": 0.1,
-     "mpiRaw": 0.1,
+     "mpi": 0.2,
+     "mpiRaw": 0.2,
      "confidence": 18.7,
      "dataQuality": 73,
      "forecastCertainty": 26.3,
@@ -1541,16 +1541,16 @@
     "rain26d": 182.33832636982117,
     "effectiveWaterMm": 130.9,
     "initialDeficitMm": 0,
-    "et0_7d": 7.380000000000001,
-    "et0_14d": 11.27,
-    "tMean20d": 5.972812758460935,
+    "et0_7d": 7.4,
+    "et0_14d": 11.29,
+    "tMean20d": 5.982812758460936,
     "tMinWindow": -1.7368600163984487,
     "tMaxWindow": 12.11303555687822,
-    "soilTemperatureMean": 1.4791666666666667,
-    "soilMoisture": 0.3852083333333332,
-    "vpdMean7d": 0.26345238095238094,
+    "soilTemperatureMean": 1.4761904761904763,
+    "soilMoisture": 0.38754166666666673,
+    "vpdMean7d": 0.26875,
     "windMean7d": 3.789682539682539,
-    "humidityMean7d": 67.94642857142858
+    "humidityMean7d": 67.40476190476191
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -1564,7 +1564,7 @@
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -5.7,
+     "contribution": -5.8,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -1614,7 +1614,7 @@
      "key": "penalty.vpd",
      "label": "Aria secca (VPD)",
      "contribution": 0,
-     "value": "VPD medio 7 giorni 0.26 kPa",
+     "value": "VPD medio 7 giorni 0.27 kPa",
      "provenance": "calibrate"
     },
     {
@@ -1883,7 +1883,7 @@
    "forecastCertainty": 92.4,
    "label": "condizioni sfavorevoli",
    "limitingFactor": "Temperatura",
-   "development": -1.1,
+   "development": -1,
    "series": [
     {
      "date": "2026-11-18",
@@ -2077,7 +2077,7 @@
      "provenance": "MODELLED",
      "rainMm": 0,
      "tMinC": 2.3,
-     "tMaxC": 7.2,
+     "tMaxC": 8,
      "windMs": 2.7777777777777777
     },
     {
@@ -2089,9 +2089,9 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 4.1,
-     "tMaxC": 7.7,
-     "windMs": 2.5
+     "tMinC": 4.3,
+     "tMaxC": 7.8,
+     "windMs": 2.4444444444444446
     },
     {
      "date": "2026-12-04",
@@ -2102,9 +2102,9 @@
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 3.9,
-     "tMaxC": 10.3,
-     "windMs": 3.3611111111111107
+     "tMinC": 4.1,
+     "tMaxC": 9.8,
+     "windMs": 3.5833333333333335
     },
     {
      "date": "2026-12-05",
@@ -2115,35 +2115,35 @@
      "forecastCertainty": 53,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 3.3,
-     "tMaxC": 9.2,
-     "windMs": 2.7777777777777777
+     "tMinC": 3.9,
+     "tMaxC": 9.6,
+     "windMs": 3.333333333333333
     },
     {
      "date": "2026-12-06",
-     "mpi": 1.1,
-     "mpiRaw": 1.1,
+     "mpi": 1.2,
+     "mpiRaw": 1.2,
      "confidence": 32.9,
      "dataQuality": 76,
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -0.2,
-     "tMaxC": 5,
-     "windMs": 3.888888888888889
+     "tMinC": 1.7,
+     "tMaxC": 5.9,
+     "windMs": 3.611111111111111
     },
     {
      "date": "2026-12-07",
-     "mpi": 0.7,
-     "mpiRaw": 0.7,
+     "mpi": 0.8,
+     "mpiRaw": 0.8,
      "confidence": 27.5,
      "dataQuality": 76,
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -2.1,
-     "tMaxC": 4,
-     "windMs": 2.833333333333333
+     "tMinC": -2,
+     "tMaxC": 4.7,
+     "windMs": 2.305555555555556
     },
     {
      "date": "2026-12-08",
@@ -2160,8 +2160,8 @@
     },
     {
      "date": "2026-12-09",
-     "mpi": 0.4,
-     "mpiRaw": 0.4,
+     "mpi": 0.5,
+     "mpiRaw": 0.5,
      "confidence": 19.4,
      "dataQuality": 76,
      "forecastCertainty": 26.3,
@@ -2178,18 +2178,18 @@
     "rain7d": 33.09503085129709,
     "rain14d": 155.59092491407452,
     "rain26d": 521.0813032915479,
-    "effectiveWaterMm": 363.7,
+    "effectiveWaterMm": 363.2,
     "initialDeficitMm": 22.8,
-    "et0_7d": 6.74,
-    "et0_14d": 11.780000000000003,
-    "tMean20d": 6.39410229395483,
+    "et0_7d": 6.86,
+    "et0_14d": 11.900000000000002,
+    "tMean20d": 6.414102293954831,
     "tMinWindow": -0.04308208232746919,
     "tMaxWindow": 13.768885898428778,
-    "soilTemperatureMean": 1.1083333333333332,
+    "soilTemperatureMean": 1.1023809523809525,
     "soilMoisture": 0.23299999999999996,
-    "vpdMean7d": 0.30654761904761907,
+    "vpdMean7d": 0.3098809523809524,
     "windMean7d": 3.0634920634920633,
-    "humidityMean7d": 62.25595238095237
+    "humidityMean7d": 62.00595238095237
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -2203,7 +2203,7 @@
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -9.1,
+     "contribution": -9.2,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -2215,7 +2215,7 @@
      "key": "water",
      "label": "Acqua disponibile nel suolo",
      "contribution": 0.1,
-     "value": "364 mm efficaci su 521 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 78 mm",
+     "value": "363 mm efficaci su 521 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 78 mm",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -2223,7 +2223,7 @@
     {
      "key": "trigger",
      "label": "Innesco dalla pioggia",
-     "contribution": 0.5,
+     "contribution": 0.4,
      "value": "pioggia di 46 mm 13 giorni fa; il massimo atteso è al giorno 12",
      "provenance": "sourced",
      "source": "Salerni E., Paoli L., Perini C. (2023), Combined impact of forest management and climate change on Boletus edulis productivity. Italian Journal of Mycology 52(1): 76-88. https://doi.org/10.6092/issn.2531-7342/16464 - monitoraggio 2000-2002 in rimboschimenti di Abies alba sul Monte Amiata, Abbadia San Salvatore (SI), 1050 m s.l.m."
@@ -2231,7 +2231,7 @@
     {
      "key": "habitat",
      "label": "Il bosco della zona",
-     "contribution": 0,
+     "contribution": -0.1,
      "value": "bosco sul 87% dell'area attorno al punto; faggeta 42%, querceto 27%, altre latifoglie 24%",
      "provenance": "calibrate"
     },
@@ -2734,8 +2734,8 @@
      "provenance": "MODELLED",
      "rainMm": 0,
      "tMinC": 1.1,
-     "tMaxC": 7.6,
-     "windMs": 2.611111111111111
+     "tMaxC": 8.8,
+     "windMs": 2.7222222222222223
     },
     {
      "date": "2026-12-03",
@@ -2746,8 +2746,8 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 0.8,
-     "tMaxC": 7.4,
+     "tMinC": 1.7,
+     "tMaxC": 8.2,
      "windMs": 3.194444444444444
     },
     {
@@ -2759,9 +2759,9 @@
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 2.3,
-     "tMaxC": 9.9,
-     "windMs": 3.333333333333333
+     "tMinC": 1.9,
+     "tMaxC": 9,
+     "windMs": 3.194444444444444
     },
     {
      "date": "2026-12-05",
@@ -2772,9 +2772,9 @@
      "forecastCertainty": 53,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 2.5,
-     "tMaxC": 8.9,
-     "windMs": 3.3611111111111107
+     "tMinC": 3.2,
+     "tMaxC": 7.9,
+     "windMs": 4.027777777777778
     },
     {
      "date": "2026-12-06",
@@ -2785,9 +2785,9 @@
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.1,
-     "tMaxC": 3,
-     "windMs": 4.444444444444445
+     "tMinC": 0.8,
+     "tMaxC": 4.2,
+     "windMs": 4.333333333333333
     },
     {
      "date": "2026-12-07",
@@ -2798,14 +2798,14 @@
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -2.5,
-     "tMaxC": 2.8,
-     "windMs": 3.222222222222222
+     "tMinC": -2.1,
+     "tMaxC": 4.1,
+     "windMs": 2.833333333333333
     },
     {
      "date": "2026-12-08",
-     "mpi": 0.3,
-     "mpiRaw": 0.3,
+     "mpi": 0.4,
+     "mpiRaw": 0.4,
      "confidence": 23.7,
      "dataQuality": 79,
      "forecastCertainty": 31.2,
@@ -2835,18 +2835,18 @@
     "rain7d": 15.480273173337313,
     "rain14d": 143.86868643031494,
     "rain26d": 585.562486169612,
-    "effectiveWaterMm": 405.2,
+    "effectiveWaterMm": 404.9,
     "initialDeficitMm": 16,
-    "et0_7d": 7.99,
-    "et0_14d": 11.910000000000002,
-    "tMean20d": 5.920030476873899,
+    "et0_7d": 8.02,
+    "et0_14d": 11.940000000000001,
+    "tMean20d": 5.950030476873899,
     "tMinWindow": -1.2889456528529648,
     "tMaxWindow": 12.990159787700401,
-    "soilTemperatureMean": 2.4517857142857147,
-    "soilMoisture": 0.24079166666666674,
-    "vpdMean7d": 0.294047619047619,
-    "windMean7d": 3.9404761904761902,
-    "humidityMean7d": 61.9404761904762
+    "soilTemperatureMean": 2.4488095238095235,
+    "soilMoisture": 0.2406666666666667,
+    "vpdMean7d": 0.29678571428571426,
+    "windMean7d": 3.956349206349206,
+    "humidityMean7d": 61.77976190476191
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -2854,13 +2854,13 @@
      "key": "thermal",
      "label": "Temperatura",
      "contribution": -18.2,
-     "value": "5.9 °C di media su 20 giorni, contro un ottimo di 15.0 °C",
+     "value": "6.0 °C di media su 20 giorni, contro un ottimo di 15.0 °C",
      "provenance": "calibrate"
     },
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -6.9,
+     "contribution": -7,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -2880,7 +2880,7 @@
     {
      "key": "trigger",
      "label": "Innesco dalla pioggia",
-     "contribution": 0.4,
+     "contribution": 0.3,
      "value": "pioggia di 50 mm 13 giorni fa; il massimo atteso è al giorno 12",
      "provenance": "sourced",
      "source": "Salerni E., Paoli L., Perini C. (2023), Combined impact of forest management and climate change on Boletus edulis productivity. Italian Journal of Mycology 52(1): 76-88. https://doi.org/10.6092/issn.2531-7342/16464 - monitoraggio 2000-2002 in rimboschimenti di Abies alba sul Monte Amiata, Abbadia San Salvatore (SI), 1050 m s.l.m."
@@ -2888,7 +2888,7 @@
     {
      "key": "habitat",
      "label": "Il bosco della zona",
-     "contribution": 0,
+     "contribution": -0.1,
      "value": "bosco sul 92% dell'area attorno al punto; faggeta 57%, altre latifoglie 31%, querceto 7%",
      "provenance": "calibrate"
     },
@@ -2910,14 +2910,14 @@
      "key": "penalty.vpd",
      "label": "Aria secca (VPD)",
      "contribution": 0,
-     "value": "VPD medio 7 giorni 0.29 kPa",
+     "value": "VPD medio 7 giorni 0.30 kPa",
      "provenance": "calibrate"
     },
     {
      "key": "penalty.heatShock",
      "label": "Impennata di caldo",
      "contribution": 0,
-     "value": "massima salita di 4.5 °C sopra la media del periodo, soglia 8 °C",
+     "value": "massima salita di 4.4 °C sopra la media del periodo, soglia 8 °C",
      "provenance": "sourced",
      "source": "Salerni E., Paoli L., Perini C. (2023), Combined impact of forest management and climate change on Boletus edulis productivity. Italian Journal of Mycology 52(1): 76-88. https://doi.org/10.6092/issn.2531-7342/16464 - monitoraggio 2000-2002 in rimboschimenti di Abies alba sul Monte Amiata, Abbadia San Salvatore (SI), 1050 m s.l.m."
     },
@@ -2925,7 +2925,7 @@
      "key": "penalty.wind",
      "label": "Vento (non applicato)",
      "contribution": 0,
-     "value": "media dei massimi giornalieri, 7 gg: 3.9 m/s",
+     "value": "media dei massimi giornalieri, 7 gg: 4.0 m/s",
      "provenance": "calibrate"
     },
     {
@@ -3325,8 +3325,8 @@
      "provenance": "MODELLED",
      "rainMm": 0,
      "tMinC": -2.8,
-     "tMaxC": 2.8,
-     "windMs": 5.111111111111111
+     "tMaxC": 3.1,
+     "windMs": 5.166666666666667
     },
     {
      "date": "2026-12-03",
@@ -3337,9 +3337,9 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -0.4,
-     "tMaxC": 6.1,
-     "windMs": 2.111111111111111
+     "tMinC": -0.1,
+     "tMaxC": 6.3,
+     "windMs": 2.2777777777777777
     },
     {
      "date": "2026-12-04",
@@ -3350,9 +3350,9 @@
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 1.5,
-     "tMaxC": 8.2,
-     "windMs": 2.4722222222222223
+     "tMinC": 1.2,
+     "tMaxC": 6.9,
+     "windMs": 3.194444444444444
     },
     {
      "date": "2026-12-05",
@@ -3363,9 +3363,9 @@
      "forecastCertainty": 53,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 0.6,
-     "tMaxC": 6.8,
-     "windMs": 2.0277777777777777
+     "tMinC": 0.7,
+     "tMaxC": 6.1,
+     "windMs": 2.638888888888889
     },
     {
      "date": "2026-12-06",
@@ -3376,9 +3376,9 @@
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.9,
-     "tMaxC": 1.1,
-     "windMs": 4.555555555555555
+     "tMinC": -0.9,
+     "tMaxC": 2.8,
+     "windMs": 4.388888888888889
     },
     {
      "date": "2026-12-07",
@@ -3389,9 +3389,9 @@
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -3.5,
-     "tMaxC": 0.7,
-     "windMs": 2.2222222222222223
+     "tMinC": -2.7,
+     "tMaxC": 2.5,
+     "windMs": 2.138888888888889
     },
     {
      "date": "2026-12-08",
@@ -3408,8 +3408,8 @@
     },
     {
      "date": "2026-12-09",
-     "mpi": 0.1,
-     "mpiRaw": 0.1,
+     "mpi": 0.2,
+     "mpiRaw": 0.2,
      "confidence": 19.3,
      "dataQuality": 76.9,
      "forecastCertainty": 26.3,
@@ -3426,18 +3426,18 @@
     "rain7d": 25.91002121363998,
     "rain14d": 112.76753756930448,
     "rain26d": 384.55860597427414,
-    "effectiveWaterMm": 280.8,
+    "effectiveWaterMm": 280.9,
     "initialDeficitMm": 0,
-    "et0_7d": 4.34,
-    "et0_14d": 7.449999999999999,
-    "tMean20d": 5.666055088655565,
+    "et0_7d": 4.3,
+    "et0_14d": 7.409999999999999,
+    "tMean20d": 5.673555088655565,
     "tMinWindow": -2.8,
     "tMaxWindow": 12.658193209440098,
-    "soilTemperatureMean": 1.9714285714285718,
-    "soilMoisture": 0.3950416666666668,
-    "vpdMean7d": 0.08726190476190476,
-    "windMean7d": 6.396825396825396,
-    "humidityMean7d": 85.97023809523809
+    "soilTemperatureMean": 2.0410714285714286,
+    "soilMoisture": 0.39562500000000006,
+    "vpdMean7d": 0.08541666666666667,
+    "windMean7d": 6.404761904761904,
+    "humidityMean7d": 86.28571428571426
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -3451,7 +3451,7 @@
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -4.5,
+     "contribution": -4.6,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -3728,7 +3728,7 @@
    "forecastCertainty": 92.4,
    "label": "condizioni sfavorevoli",
    "limitingFactor": "Stagione e quota",
-   "development": -3.7,
+   "development": -3.6,
    "series": [
     {
      "date": "2026-11-18",
@@ -3921,8 +3921,8 @@
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
      "rainMm": 0,
-     "tMinC": 1.1,
-     "tMaxC": 6.5,
+     "tMinC": 0.8,
+     "tMaxC": 7,
      "windMs": 2.2222222222222223
     },
     {
@@ -3934,48 +3934,48 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 2.4,
-     "tMaxC": 9.3,
-     "windMs": 1.2222222222222223
+     "tMinC": 3.2,
+     "tMaxC": 9.6,
+     "windMs": 1.1944444444444444
     },
     {
      "date": "2026-12-04",
-     "mpi": 3.7,
-     "mpiRaw": 3.7,
+     "mpi": 3.8,
+     "mpiRaw": 3.8,
      "confidence": 47.8,
      "dataQuality": 76.2,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 4,
-     "tMaxC": 10.2,
-     "windMs": 1.5277777777777777
+     "tMinC": 4.3,
+     "tMaxC": 10.3,
+     "windMs": 1.5
     },
     {
      "date": "2026-12-05",
-     "mpi": 3.4,
-     "mpiRaw": 3.4,
+     "mpi": 3.5,
+     "mpiRaw": 3.5,
      "confidence": 39.6,
      "dataQuality": 76.2,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 4.6,
-     "tMaxC": 10.1,
-     "windMs": 2.638888888888889
+     "tMinC": 4.4,
+     "tMaxC": 10.5,
+     "windMs": 3.611111111111111
     },
     {
      "date": "2026-12-06",
-     "mpi": 2.9,
-     "mpiRaw": 2.9,
+     "mpi": 3,
+     "mpiRaw": 3,
      "confidence": 32.9,
      "dataQuality": 76.2,
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 1.4,
-     "tMaxC": 6.4,
-     "windMs": 6.444444444444444
+     "tMinC": 2.3,
+     "tMaxC": 6.6,
+     "windMs": 6.055555555555555
     },
     {
      "date": "2026-12-07",
@@ -3987,13 +3987,13 @@
      "provenance": "FORECAST",
      "rainMm": 0,
      "tMinC": 0,
-     "tMaxC": 4.8,
-     "windMs": 3.8055555555555554
+     "tMaxC": 5.2,
+     "windMs": 2.9166666666666665
     },
     {
      "date": "2026-12-08",
-     "mpi": 1.4,
-     "mpiRaw": 1.4,
+     "mpi": 1.5,
+     "mpiRaw": 1.5,
      "confidence": 22.9,
      "dataQuality": 76.2,
      "forecastCertainty": 31.2,
@@ -4005,8 +4005,8 @@
     },
     {
      "date": "2026-12-09",
-     "mpi": 1,
-     "mpiRaw": 1,
+     "mpi": 1.1,
+     "mpiRaw": 1.1,
      "confidence": 19.3,
      "dataQuality": 76.2,
      "forecastCertainty": 26.3,
@@ -4025,23 +4025,23 @@
     "rain26d": 179.0285007048253,
     "effectiveWaterMm": 120.8,
     "initialDeficitMm": 3.4,
-    "et0_7d": 6.890000000000001,
-    "et0_14d": 13.88,
-    "tMean20d": 9.242827966098417,
+    "et0_7d": 6.9,
+    "et0_14d": 13.89,
+    "tMean20d": 9.247827966098416,
     "tMinWindow": 0.7186113776419845,
     "tMaxWindow": 16.510406127041364,
-    "soilTemperatureMean": 6.861309523809523,
-    "soilMoisture": 0.3358750000000001,
-    "vpdMean7d": 0.20494047619047623,
+    "soilTemperatureMean": 6.894047619047618,
+    "soilMoisture": 0.3369166666666666,
+    "vpdMean7d": 0.20875000000000002,
     "windMean7d": 4.472222222222222,
-    "humidityMean7d": 76.92261904761905
+    "humidityMean7d": 76.53571428571429
    },
    "positiveFactors": [],
    "negativeFactors": [
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -31.6,
+     "contribution": -31.7,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -4098,7 +4098,7 @@
      "key": "penalty.vpd",
      "label": "Aria secca (VPD)",
      "contribution": 0,
-     "value": "VPD medio 7 giorni 0.20 kPa",
+     "value": "VPD medio 7 giorni 0.21 kPa",
      "provenance": "calibrate"
     },
     {
