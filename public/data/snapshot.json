@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1",
- "generatedAt": "2026-12-31T03:35:42.871Z",
+ "generatedAt": "2026-12-31T19:06:07.077Z",
  "algorithmVersion": "1.7.0-porcino",
  "referenceDate": "2026-12-31",
  "zones": [
@@ -218,10 +218,10 @@
      "dataQuality": 77.1,
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
-     "rainMm": 4,
-     "tMinC": 4.9,
-     "tMaxC": 9.2,
-     "windMs": 9.88888888888889
+     "rainMm": 6.6,
+     "tMinC": 4.7,
+     "tMaxC": 8.9,
+     "windMs": 9.055555555555555
     },
     {
      "date": "2027-01-01",
@@ -232,9 +232,9 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 3,
+     "tMinC": 3.6,
      "tMaxC": 6.6,
-     "windMs": 8.86111111111111
+     "windMs": 9.86111111111111
     },
     {
      "date": "2027-01-02",
@@ -244,10 +244,10 @@
      "dataQuality": 77.1,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
-     "rainMm": 8,
-     "tMinC": 5.8,
-     "tMaxC": 8.8,
-     "windMs": 9.527777777777777
+     "rainMm": 13.2,
+     "tMinC": 5.9,
+     "tMaxC": 8.3,
+     "windMs": 8.972222222222221
     },
     {
      "date": "2027-01-03",
@@ -257,10 +257,10 @@
      "dataQuality": 77.1,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
-     "rainMm": 2.7,
+     "rainMm": 1.3,
      "tMinC": -2,
-     "tMaxC": 6,
-     "windMs": 7.749999999999999
+     "tMaxC": 6.8,
+     "windMs": 6.361111111111111
     },
     {
      "date": "2027-01-04",
@@ -271,22 +271,22 @@
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -2.6,
-     "tMaxC": 1.9,
-     "windMs": 6.305555555555555
+     "tMinC": -2.3,
+     "tMaxC": 0.8,
+     "windMs": 6.333333333333333
     },
     {
      "date": "2027-01-05",
-     "mpi": 0.2,
-     "mpiRaw": 0.2,
+     "mpi": 0.3,
+     "mpiRaw": 0.3,
      "confidence": 27.6,
      "dataQuality": 77.1,
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.1,
+     "tMinC": -1.2,
      "tMaxC": 4.5,
-     "windMs": 3.944444444444444
+     "windMs": 5.249999999999999
     },
     {
      "date": "2027-01-06",
@@ -309,30 +309,30 @@
      "dataQuality": 77.1,
      "forecastCertainty": 26.3,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": 0.5,
-     "tMaxC": 5.4,
-     "windMs": 2.694444444444444
+     "rainMm": 0.4,
+     "tMinC": 0,
+     "tMaxC": 8.1,
+     "windMs": 4.611111111111112
     }
    ],
    "weather": {
-    "rain24h": 4,
-    "rain72h": 11.780626451798053,
-    "rain7d": 12.362546937417946,
-    "rain14d": 153.34771883510078,
-    "rain26d": 164.18770611537516,
-    "effectiveWaterMm": 128.8,
+    "rain24h": 6.6,
+    "rain72h": 14.38062645179805,
+    "rain7d": 14.962546937417946,
+    "rain14d": 155.94771883510077,
+    "rain26d": 166.78770611537516,
+    "effectiveWaterMm": 131.5,
     "initialDeficitMm": 0,
-    "et0_7d": 6.4,
-    "et0_14d": 11.69,
-    "tMean20d": 5.810156423614252,
+    "et0_7d": 6.25,
+    "et0_14d": 11.54,
+    "tMean20d": 5.797656423614252,
     "tMinWindow": -2.657779247858636,
     "tMaxWindow": 13.42466249631723,
-    "soilTemperatureMean": 5.454166666666667,
-    "soilMoisture": 0.40154166666666663,
-    "vpdMean7d": 0.25202380952380954,
-    "windMean7d": 4.535714285714286,
-    "humidityMean7d": 73.13095238095238
+    "soilTemperatureMean": 5.482142857142857,
+    "soilMoisture": 0.4032916666666666,
+    "vpdMean7d": 0.24613095238095237,
+    "windMean7d": 4.416666666666666,
+    "humidityMean7d": 73.73214285714286
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -358,7 +358,7 @@
      "key": "water",
      "label": "Acqua disponibile nel suolo",
      "contribution": 0,
-     "value": "129 mm efficaci su 164 mm caduti in 26 giorni",
+     "value": "132 mm efficaci su 167 mm caduti in 26 giorni",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -411,7 +411,7 @@
      "key": "penalty.wind",
      "label": "Vento (non applicato)",
      "contribution": 0,
-     "value": "media dei massimi giornalieri, 7 gg: 4.5 m/s",
+     "value": "media dei massimi giornalieri, 7 gg: 4.4 m/s",
      "provenance": "calibrate"
     },
     {
@@ -560,7 +560,7 @@
     "peakDate": "2027-01-02",
     "peakMpi": 0.6,
     "start": "2026-12-31",
-    "end": "2027-01-04",
+    "end": "2027-01-05",
     "narrative": "Le condizioni restano sfavorevoli per tutto l'orizzonte disponibile. Il limite principale resta stagione e quota. L'incertezza cresce con i giorni: il picco è una previsione a 2 giorni."
    },
    "observedDays": 60,
@@ -839,10 +839,10 @@
      "dataQuality": 74.3,
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
-     "rainMm": 2,
+     "rainMm": 2.4,
      "tMinC": 4.4,
      "tMaxC": 8.2,
-     "windMs": 8.944444444444445
+     "windMs": 9.055555555555555
     },
     {
      "date": "2027-01-01",
@@ -852,10 +852,10 @@
      "dataQuality": 74.3,
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
-     "rainMm": 0.35,
-     "tMinC": 3.1,
+     "rainMm": 0.1,
+     "tMinC": 3.6,
      "tMaxC": 6.6,
-     "windMs": 9.61111111111111
+     "windMs": 9.416666666666666
     },
     {
      "date": "2027-01-02",
@@ -865,10 +865,10 @@
      "dataQuality": 74.3,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
-     "rainMm": 22.03,
-     "tMinC": 5.4,
-     "tMaxC": 8.3,
-     "windMs": 8.88888888888889
+     "rainMm": 15.28,
+     "tMinC": 4.9,
+     "tMaxC": 8.4,
+     "windMs": 8.972222222222221
     },
     {
      "date": "2027-01-03",
@@ -878,10 +878,10 @@
      "dataQuality": 74.3,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
-     "rainMm": 7.4,
-     "tMinC": -1.3,
-     "tMaxC": 5.5,
-     "windMs": 6.083333333333333
+     "rainMm": 19.8,
+     "tMinC": -1.7,
+     "tMaxC": 5.7,
+     "windMs": 6.194444444444445
     },
     {
      "date": "2027-01-04",
@@ -891,10 +891,10 @@
      "dataQuality": 74.3,
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": -1.4,
-     "tMaxC": 2.4,
-     "windMs": 5.194444444444444
+     "rainMm": 4,
+     "tMinC": -1.9,
+     "tMaxC": 0.6,
+     "windMs": 6.805555555555555
     },
     {
      "date": "2027-01-05",
@@ -905,9 +905,9 @@
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.9,
+     "tMinC": -1.5,
      "tMaxC": 4.3,
-     "windMs": 2.3333333333333335
+     "windMs": 2.638888888888889
     },
     {
      "date": "2027-01-06",
@@ -918,7 +918,7 @@
      "forecastCertainty": 31.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -0.8,
+     "tMinC": -1.3,
      "tMaxC": 6,
      "windMs": 1.777777777777778
     },
@@ -930,30 +930,30 @@
      "dataQuality": 74.3,
      "forecastCertainty": 26.3,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": -4,
-     "tMaxC": 3,
-     "windMs": 1.1111111111111112
+     "rainMm": 10,
+     "tMinC": -4.7,
+     "tMaxC": 4.4,
+     "windMs": 2.4722222222222223
     }
    ],
    "weather": {
-    "rain24h": 2,
-    "rain72h": 5.07713233307547,
-    "rain7d": 5.26295227266972,
-    "rain14d": 116.98565357838787,
-    "rain26d": 121.19619352249218,
-    "effectiveWaterMm": 96.7,
+    "rain24h": 2.4,
+    "rain72h": 5.47713233307547,
+    "rain7d": 5.66295227266972,
+    "rain14d": 117.38565357838787,
+    "rain26d": 121.59619352249219,
+    "effectiveWaterMm": 97.2,
     "initialDeficitMm": 0,
-    "et0_7d": 5.3900000000000015,
-    "et0_14d": 9.34,
+    "et0_7d": 5.270000000000001,
+    "et0_14d": 9.219999999999999,
     "tMean20d": 5.440300657087303,
     "tMinWindow": -1.0957186703556896,
     "tMaxWindow": 11.575280154579394,
-    "soilTemperatureMean": 3.73452380952381,
-    "soilMoisture": 0.4234999999999998,
-    "vpdMean7d": 0.2192261904761905,
-    "windMean7d": 4.345238095238095,
-    "humidityMean7d": 77.19642857142857
+    "soilTemperatureMean": 3.7654761904761913,
+    "soilMoisture": 0.42624999999999996,
+    "vpdMean7d": 0.2150595238095238,
+    "windMean7d": 4.361111111111112,
+    "humidityMean7d": 77.63690476190477
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -979,7 +979,7 @@
      "key": "water",
      "label": "Acqua disponibile nel suolo",
      "contribution": 0,
-     "value": "97 mm efficaci su 121 mm caduti in 26 giorni",
+     "value": "97 mm efficaci su 122 mm caduti in 26 giorni",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -1032,7 +1032,7 @@
      "key": "penalty.wind",
      "label": "Vento (non applicato)",
      "contribution": 0,
-     "value": "media dei massimi giornalieri, 7 gg: 4.3 m/s",
+     "value": "media dei massimi giornalieri, 7 gg: 4.4 m/s",
      "provenance": "calibrate"
     },
     {
@@ -1436,10 +1436,10 @@
      "dataQuality": 73,
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
-     "rainMm": 3.6,
-     "tMinC": 3.1,
-     "tMaxC": 6.9,
-     "windMs": 9.138888888888888
+     "rainMm": 2.4,
+     "tMinC": 3,
+     "tMaxC": 6.7,
+     "windMs": 8.555555555555555
     },
     {
      "date": "2027-01-01",
@@ -1450,9 +1450,9 @@
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 2.3,
-     "tMaxC": 4.6,
-     "windMs": 9.416666666666666
+     "tMinC": 2.2,
+     "tMaxC": 4.4,
+     "windMs": 8.972222222222221
     },
     {
      "date": "2027-01-02",
@@ -1462,23 +1462,23 @@
      "dataQuality": 73,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
-     "rainMm": 39.8,
+     "rainMm": 35.23,
      "tMinC": 4,
-     "tMaxC": 6.8,
-     "windMs": 9.63888888888889
+     "tMaxC": 7,
+     "windMs": 9.5
     },
     {
      "date": "2027-01-03",
-     "mpi": 0.3,
-     "mpiRaw": 0.3,
+     "mpi": 0.2,
+     "mpiRaw": 0.2,
      "confidence": 38.1,
      "dataQuality": 73,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
-     "rainMm": 7.5,
-     "tMinC": -2.5,
+     "rainMm": 13.1,
+     "tMinC": -2.9,
      "tMaxC": 4,
-     "windMs": 7.694444444444444
+     "windMs": 7.25
     },
     {
      "date": "2027-01-04",
@@ -1488,23 +1488,23 @@
      "dataQuality": 73,
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": -2.5,
-     "tMaxC": 1,
-     "windMs": 5.777777777777778
+     "rainMm": 0.4,
+     "tMinC": -2.8,
+     "tMaxC": -0.3,
+     "windMs": 6.361111111111111
     },
     {
      "date": "2027-01-05",
-     "mpi": 0.2,
-     "mpiRaw": 0.2,
+     "mpi": 0.1,
+     "mpiRaw": 0.1,
      "confidence": 26.5,
      "dataQuality": 73,
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.9,
+     "tMinC": -1.6,
      "tMaxC": 4,
-     "windMs": 2.611111111111111
+     "windMs": 3.7777777777777777
     },
     {
      "date": "2027-01-06",
@@ -1515,7 +1515,7 @@
      "forecastCertainty": 31.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.8,
+     "tMinC": -1.4,
      "tMaxC": 4.9,
      "windMs": 1.5277777777777777
     },
@@ -1527,30 +1527,30 @@
      "dataQuality": 73,
      "forecastCertainty": 26.3,
      "provenance": "FORECAST",
-     "rainMm": 0.6,
-     "tMinC": -4.6,
-     "tMaxC": 2,
-     "windMs": 1.5
+     "rainMm": 17.8,
+     "tMinC": -1.8,
+     "tMaxC": 3.5,
+     "windMs": 2.25
     }
    ],
    "weather": {
-    "rain24h": 3.6,
-    "rain72h": 8.631992713329742,
-    "rain7d": 9.744659378862035,
-    "rain14d": 77.03101990793276,
-    "rain26d": 86.31810855076021,
-    "effectiveWaterMm": 68.4,
+    "rain24h": 2.4,
+    "rain72h": 7.431992713329743,
+    "rain7d": 8.544659378862034,
+    "rain14d": 75.83101990793277,
+    "rain26d": 85.11810855076023,
+    "effectiveWaterMm": 67.2,
     "initialDeficitMm": 0,
-    "et0_7d": 6.69,
-    "et0_14d": 11.100000000000001,
-    "tMean20d": 5.4302295832857395,
+    "et0_7d": 6.58,
+    "et0_14d": 10.990000000000002,
+    "tMean20d": 5.422729583285739,
     "tMinWindow": 0.8293918059457686,
     "tMaxWindow": 10.600251084860698,
-    "soilTemperatureMean": 2.1392857142857147,
-    "soilMoisture": 0.41562499999999997,
-    "vpdMean7d": 0.28500000000000003,
-    "windMean7d": 4.662698412698413,
-    "humidityMean7d": 71.61904761904762
+    "soilTemperatureMean": 2.180357142857143,
+    "soilMoisture": 0.41920833333333335,
+    "vpdMean7d": 0.2817857142857143,
+    "windMean7d": 4.57936507936508,
+    "humidityMean7d": 71.9702380952381
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -1576,7 +1576,7 @@
      "key": "water",
      "label": "Acqua disponibile nel suolo",
      "contribution": 0,
-     "value": "68 mm efficaci su 86 mm caduti in 26 giorni",
+     "value": "67 mm efficaci su 85 mm caduti in 26 giorni",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -1614,7 +1614,7 @@
      "key": "penalty.vpd",
      "label": "Aria secca (VPD)",
      "contribution": 0,
-     "value": "VPD medio 7 giorni 0.29 kPa",
+     "value": "VPD medio 7 giorni 0.28 kPa",
      "provenance": "calibrate"
     },
     {
@@ -1629,7 +1629,7 @@
      "key": "penalty.wind",
      "label": "Vento (non applicato)",
      "contribution": 0,
-     "value": "media dei massimi giornalieri, 7 gg: 4.7 m/s",
+     "value": "media dei massimi giornalieri, 7 gg: 4.6 m/s",
      "provenance": "calibrate"
     },
     {
@@ -1778,7 +1778,7 @@
     "peakDate": "2026-12-31",
     "peakMpi": 0.4,
     "start": "2026-12-31",
-    "end": "2027-01-05",
+    "end": "2027-01-04",
     "narrative": "Le condizioni restano sfavorevoli per tutto l'orizzonte disponibile. Il limite principale resta temperatura."
    },
    "observedDays": 60,
@@ -1883,7 +1883,7 @@
    "forecastCertainty": 92.4,
    "label": "condizioni sfavorevoli",
    "limitingFactor": "Stagione e quota",
-   "development": -0.1,
+   "development": -0.2,
    "series": [
     {
      "date": "2026-12-17",
@@ -2075,10 +2075,10 @@
      "dataQuality": 76,
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
-     "rainMm": 24.1,
-     "tMinC": 2.2,
-     "tMaxC": 6.7,
-     "windMs": 6.472222222222222
+     "rainMm": 27.6,
+     "tMinC": 3.3,
+     "tMaxC": 6.4,
+     "windMs": 5.888888888888888
     },
     {
      "date": "2027-01-01",
@@ -2088,23 +2088,23 @@
      "dataQuality": 76,
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
-     "rainMm": 10,
-     "tMinC": 0.1,
-     "tMaxC": 4.6,
-     "windMs": 9.583333333333334
+     "rainMm": 9,
+     "tMinC": 0.6,
+     "tMaxC": 4.9,
+     "windMs": 9.972222222222221
     },
     {
      "date": "2027-01-02",
-     "mpi": 0.4,
-     "mpiRaw": 0.4,
+     "mpi": 0.5,
+     "mpiRaw": 0.5,
      "confidence": 47.8,
      "dataQuality": 76,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
-     "rainMm": 88.58,
-     "tMinC": 2.8,
+     "rainMm": 65.23,
+     "tMinC": 2,
      "tMaxC": 7,
-     "windMs": 6.027777777777778
+     "windMs": 8.694444444444445
     },
     {
      "date": "2027-01-03",
@@ -2114,23 +2114,23 @@
      "dataQuality": 76,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
-     "rainMm": 2.6,
-     "tMinC": -1.6,
-     "tMaxC": 3.5,
-     "windMs": 4.333333333333333
+     "rainMm": 20.2,
+     "tMinC": -2.1,
+     "tMaxC": 2,
+     "windMs": 4.638888888888888
     },
     {
      "date": "2027-01-04",
-     "mpi": 0.3,
-     "mpiRaw": 0.3,
+     "mpi": 0.2,
+     "mpiRaw": 0.2,
      "confidence": 32.9,
      "dataQuality": 76,
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.5,
-     "tMaxC": 1.6,
-     "windMs": 5.5
+     "tMinC": -2.3,
+     "tMaxC": 0.3,
+     "windMs": 3.2777777777777777
     },
     {
      "date": "2027-01-05",
@@ -2141,9 +2141,9 @@
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -2.4,
-     "tMaxC": 3.6,
-     "windMs": 2.5
+     "tMinC": -2.2,
+     "tMaxC": 4,
+     "windMs": 3.138888888888889
     },
     {
      "date": "2027-01-06",
@@ -2154,7 +2154,7 @@
      "forecastCertainty": 31.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 0.9,
+     "tMinC": 1.1,
      "tMaxC": 7.4,
      "windMs": 1.8055555555555556
     },
@@ -2166,37 +2166,37 @@
      "dataQuality": 76,
      "forecastCertainty": 26.3,
      "provenance": "FORECAST",
-     "rainMm": 1.2,
-     "tMinC": -3.6,
-     "tMaxC": 3.8,
-     "windMs": 1.972222222222222
+     "rainMm": 11.4,
+     "tMinC": -0.3,
+     "tMaxC": 4,
+     "windMs": 2.0277777777777777
     }
    ],
    "weather": {
-    "rain24h": 24.1,
-    "rain72h": 28.438957092861695,
-    "rain7d": 28.561120365648257,
-    "rain14d": 167.63864908911665,
-    "rain26d": 175.64066581785139,
-    "effectiveWaterMm": 142.6,
+    "rain24h": 27.6,
+    "rain72h": 31.938957092861695,
+    "rain7d": 32.06112036564826,
+    "rain14d": 171.13864908911665,
+    "rain26d": 179.14066581785139,
+    "effectiveWaterMm": 146.1,
     "initialDeficitMm": 33.2,
-    "et0_7d": 5.99,
-    "et0_14d": 9.610000000000001,
-    "tMean20d": 5.6578376117370714,
+    "et0_7d": 5.97,
+    "et0_14d": 9.590000000000002,
+    "tMean20d": 5.677837611737071,
     "tMinWindow": 0.17051250982812657,
     "tMaxWindow": 13.790687124687526,
-    "soilTemperatureMean": 4.055357142857143,
-    "soilMoisture": 0.3498333333333334,
-    "vpdMean7d": 0.2592261904761905,
-    "windMean7d": 4.095238095238096,
-    "humidityMean7d": 75.08333333333333
+    "soilTemperatureMean": 4.069642857142857,
+    "soilMoisture": 0.348625,
+    "vpdMean7d": 0.2576190476190477,
+    "windMean7d": 4.011904761904762,
+    "humidityMean7d": 75.30357142857143
    },
    "positiveFactors": [],
    "negativeFactors": [
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -7.3,
+     "contribution": -7.4,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -2214,8 +2214,8 @@
     {
      "key": "water",
      "label": "Acqua disponibile nel suolo",
-     "contribution": 0.1,
-     "value": "143 mm efficaci su 176 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 88 mm",
+     "contribution": 0,
+     "value": "146 mm efficaci su 179 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 88 mm",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -2268,7 +2268,7 @@
      "key": "penalty.wind",
      "label": "Vento (non applicato)",
      "contribution": 0,
-     "value": "media dei massimi giornalieri, 7 gg: 4.1 m/s",
+     "value": "media dei massimi giornalieri, 7 gg: 4.0 m/s",
      "provenance": "calibrate"
     },
     {
@@ -2417,7 +2417,7 @@
     "peakDate": "2026-12-31",
     "peakMpi": 0.5,
     "start": "2026-12-31",
-    "end": "2027-01-04",
+    "end": "2027-01-03",
     "narrative": "Le condizioni restano sfavorevoli per tutto l'orizzonte disponibile. Il limite principale resta stagione e quota."
    },
    "observedDays": 60,
@@ -2732,10 +2732,10 @@
      "dataQuality": 79,
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
-     "rainMm": 30.5,
-     "tMinC": 2.8,
-     "tMaxC": 6.7,
-     "windMs": 8.305555555555555
+     "rainMm": 9.7,
+     "tMinC": 3.8,
+     "tMaxC": 6.3,
+     "windMs": 7.694444444444444
     },
     {
      "date": "2027-01-01",
@@ -2745,10 +2745,10 @@
      "dataQuality": 79,
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
-     "rainMm": 18.07,
-     "tMinC": -0.3,
-     "tMaxC": 4.7,
-     "windMs": 11.305555555555555
+     "rainMm": 15.88,
+     "tMinC": 0.3,
+     "tMaxC": 5,
+     "windMs": 11.527777777777777
     },
     {
      "date": "2027-01-02",
@@ -2758,23 +2758,23 @@
      "dataQuality": 79,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
-     "rainMm": 76.52,
-     "tMinC": 3.7,
-     "tMaxC": 7.1,
-     "windMs": 11.027777777777779
+     "rainMm": 101.1,
+     "tMinC": 2.8,
+     "tMaxC": 6.9,
+     "windMs": 11.694444444444445
     },
     {
      "date": "2027-01-03",
-     "mpi": 0.3,
-     "mpiRaw": 0.3,
+     "mpi": 0.2,
+     "mpiRaw": 0.2,
      "confidence": 41,
      "dataQuality": 79,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
-     "rainMm": 5.1,
-     "tMinC": -1.7,
-     "tMaxC": 3.7,
-     "windMs": 4.638888888888888
+     "rainMm": 23.4,
+     "tMinC": -2.5,
+     "tMaxC": 2.8,
+     "windMs": 7.277777777777778
     },
     {
      "date": "2027-01-04",
@@ -2785,22 +2785,22 @@
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.8,
-     "tMaxC": 1.3,
-     "windMs": 5
+     "tMinC": -2.3,
+     "tMaxC": 0.3,
+     "windMs": 6.222222222222221
     },
     {
      "date": "2027-01-05",
-     "mpi": 0.2,
-     "mpiRaw": 0.2,
+     "mpi": 0.1,
+     "mpiRaw": 0.1,
      "confidence": 28.4,
      "dataQuality": 79,
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -1.3,
-     "tMaxC": 4.1,
-     "windMs": 2.9166666666666665
+     "tMinC": -1.9,
+     "tMaxC": 4.2,
+     "windMs": 3.4444444444444446
     },
     {
      "date": "2027-01-06",
@@ -2823,30 +2823,30 @@
      "dataQuality": 79,
      "forecastCertainty": 26.3,
      "provenance": "FORECAST",
-     "rainMm": 1.2,
-     "tMinC": -2,
-     "tMaxC": 4.1,
-     "windMs": 2.944444444444444
+     "rainMm": 9.6,
+     "tMinC": 0.3,
+     "tMaxC": 5.7,
+     "windMs": 5.333333333333333
     }
    ],
    "weather": {
-    "rain24h": 30.5,
-    "rain72h": 37.27186037984108,
-    "rain7d": 38.31344008037208,
-    "rain14d": 256.3107219703826,
-    "rain26d": 263.72763301300495,
-    "effectiveWaterMm": 217.7,
+    "rain24h": 9.7,
+    "rain72h": 16.471860379841075,
+    "rain7d": 17.51344008037208,
+    "rain14d": 235.51072197038255,
+    "rain26d": 242.92763301300496,
+    "effectiveWaterMm": 196.9,
     "initialDeficitMm": 24.8,
-    "et0_7d": 4.76,
-    "et0_14d": 7.779999999999999,
-    "tMean20d": 4.95009883340183,
+    "et0_7d": 4.75,
+    "et0_14d": 7.77,
+    "tMean20d": 4.9650988334018304,
     "tMinWindow": -1.7363642581748526,
     "tMaxWindow": 12.228597495100283,
-    "soilTemperatureMean": 3.963095238095238,
-    "soilMoisture": 0.33562500000000006,
-    "vpdMean7d": 0.2285119047619048,
-    "windMean7d": 3.8531746031746033,
-    "humidityMean7d": 76.50595238095238
+    "soilTemperatureMean": 3.978571428571428,
+    "soilMoisture": 0.3402500000000001,
+    "vpdMean7d": 0.22815476190476194,
+    "windMean7d": 3.765873015873016,
+    "humidityMean7d": 76.54761904761905
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -2872,7 +2872,7 @@
      "key": "water",
      "label": "Acqua disponibile nel suolo",
      "contribution": 0,
-     "value": "218 mm efficaci su 264 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 80 mm",
+     "value": "197 mm efficaci su 243 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 80 mm",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -2925,7 +2925,7 @@
      "key": "penalty.wind",
      "label": "Vento (non applicato)",
      "contribution": 0,
-     "value": "media dei massimi giornalieri, 7 gg: 3.9 m/s",
+     "value": "media dei massimi giornalieri, 7 gg: 3.8 m/s",
      "provenance": "calibrate"
     },
     {
@@ -3074,7 +3074,7 @@
     "peakDate": "2026-12-31",
     "peakMpi": 0.3,
     "start": "2026-12-31",
-    "end": "2027-01-05",
+    "end": "2027-01-04",
     "narrative": "Le condizioni restano sfavorevoli per tutto l'orizzonte disponibile. Il limite principale resta temperatura."
    },
    "observedDays": 60,
@@ -3131,7 +3131,7 @@
    "forecastCertainty": 92.4,
    "label": "condizioni sfavorevoli",
    "limitingFactor": "Temperatura",
-   "development": 0,
+   "development": -0.1,
    "series": [
     {
      "date": "2026-12-17",
@@ -3323,10 +3323,10 @@
      "dataQuality": 76.9,
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
-     "rainMm": 14.4,
-     "tMinC": 3.9,
-     "tMaxC": 7.5,
-     "windMs": 10.25
+     "rainMm": 11.3,
+     "tMinC": 4.2,
+     "tMaxC": 7.2,
+     "windMs": 9.88888888888889
     },
     {
      "date": "2027-01-01",
@@ -3336,10 +3336,10 @@
      "dataQuality": 76.9,
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
-     "rainMm": 11.08,
-     "tMinC": 2.1,
+     "rainMm": 7.28,
+     "tMinC": 2.9,
      "tMaxC": 5.1,
-     "windMs": 14.416666666666666
+     "windMs": 13.777777777777779
     },
     {
      "date": "2027-01-02",
@@ -3349,23 +3349,23 @@
      "dataQuality": 76.9,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
-     "rainMm": 27.38,
-     "tMinC": 4.5,
-     "tMaxC": 7.9,
-     "windMs": 12.027777777777777
+     "rainMm": 73.98,
+     "tMinC": 1.4,
+     "tMaxC": 7.4,
+     "windMs": 12.416666666666668
     },
     {
      "date": "2027-01-03",
-     "mpi": 0.4,
-     "mpiRaw": 0.4,
+     "mpi": 0.2,
+     "mpiRaw": 0.2,
      "confidence": 39.9,
      "dataQuality": 76.9,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
-     "rainMm": 15.7,
-     "tMinC": -1.4,
-     "tMaxC": 5.2,
-     "windMs": 4.444444444444445
+     "rainMm": 33.4,
+     "tMinC": -2.8,
+     "tMaxC": 1.4,
+     "windMs": 6.499999999999999
     },
     {
      "date": "2027-01-04",
@@ -3375,10 +3375,10 @@
      "dataQuality": 76.9,
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": -2.4,
-     "tMaxC": 1.3,
-     "windMs": 4.388888888888889
+     "rainMm": 0.6,
+     "tMinC": -2.3,
+     "tMaxC": -0.3,
+     "windMs": 4.805555555555555
     },
     {
      "date": "2027-01-05",
@@ -3389,14 +3389,14 @@
      "forecastCertainty": 37.1,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": -2.3,
+     "tMinC": -1.9,
      "tMaxC": 3.2,
-     "windMs": 2.388888888888889
+     "windMs": 3.138888888888889
     },
     {
      "date": "2027-01-06",
-     "mpi": 0.2,
-     "mpiRaw": 0.2,
+     "mpi": 0.1,
+     "mpiRaw": 0.1,
      "confidence": 23.1,
      "dataQuality": 76.9,
      "forecastCertainty": 31.2,
@@ -3404,7 +3404,7 @@
      "rainMm": 0,
      "tMinC": -2.2,
      "tMaxC": 4.6,
-     "windMs": 1.6944444444444442
+     "windMs": 2.1666666666666665
     },
     {
      "date": "2027-01-07",
@@ -3414,30 +3414,30 @@
      "dataQuality": 76.9,
      "forecastCertainty": 26.3,
      "provenance": "FORECAST",
-     "rainMm": 0.6,
-     "tMinC": -4.1,
-     "tMaxC": 2.9,
-     "windMs": 2.5277777777777777
+     "rainMm": 7.2,
+     "tMinC": -1,
+     "tMaxC": 5.9,
+     "windMs": 7.5
     }
    ],
    "weather": {
-    "rain24h": 14.4,
-    "rain72h": 16.641608302449644,
-    "rain7d": 16.768289319134077,
-    "rain14d": 149.88983645368037,
-    "rain26d": 152.34941130810338,
-    "effectiveWaterMm": 124.9,
+    "rain24h": 11.3,
+    "rain72h": 13.541608302449642,
+    "rain7d": 13.668289319134075,
+    "rain14d": 146.78983645368038,
+    "rain26d": 149.2494113081034,
+    "effectiveWaterMm": 121.9,
     "initialDeficitMm": 0,
-    "et0_7d": 4.31,
-    "et0_14d": 6.6899999999999995,
+    "et0_7d": 4.279999999999999,
+    "et0_14d": 6.659999999999999,
     "tMean20d": 5.55370940547706,
     "tMinWindow": 0.9522295867668187,
     "tMaxWindow": 12.112615874679694,
-    "soilTemperatureMean": 4.377976190476191,
-    "soilMoisture": 0.42320833333333335,
-    "vpdMean7d": 0.13529761904761906,
-    "windMean7d": 6.0396825396825395,
-    "humidityMean7d": 85.58928571428571
+    "soilTemperatureMean": 4.3880952380952385,
+    "soilMoisture": 0.4247916666666665,
+    "vpdMean7d": 0.13464285714285715,
+    "windMean7d": 5.988095238095239,
+    "humidityMean7d": 85.6547619047619
    },
    "positiveFactors": [],
    "negativeFactors": [
@@ -3463,7 +3463,7 @@
      "key": "water",
      "label": "Acqua disponibile nel suolo",
      "contribution": 0,
-     "value": "125 mm efficaci su 152 mm caduti in 26 giorni",
+     "value": "122 mm efficaci su 149 mm caduti in 26 giorni",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -3501,7 +3501,7 @@
      "key": "penalty.vpd",
      "label": "Aria secca (VPD)",
      "contribution": 0,
-     "value": "VPD medio 7 giorni 0.14 kPa",
+     "value": "VPD medio 7 giorni 0.13 kPa",
      "provenance": "calibrate"
     },
     {
@@ -3665,7 +3665,7 @@
     "peakDate": "2026-12-31",
     "peakMpi": 0.4,
     "start": "2026-12-31",
-    "end": "2027-01-06",
+    "end": "2027-01-05",
     "narrative": "Le condizioni restano sfavorevoli per tutto l'orizzonte disponibile. Il limite principale resta temperatura."
    },
    "observedDays": 60,
@@ -3920,10 +3920,10 @@
      "dataQuality": 76.2,
      "forecastCertainty": 92.4,
      "provenance": "MODELLED",
-     "rainMm": 2.3,
+     "rainMm": 11.9,
      "tMinC": 6.3,
      "tMaxC": 10.5,
-     "windMs": 7.361111111111111
+     "windMs": 6.861111111111111
     },
     {
      "date": "2027-01-01",
@@ -3933,10 +3933,10 @@
      "dataQuality": 76.2,
      "forecastCertainty": 76.5,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": 5.2,
+     "rainMm": 0.1,
+     "tMinC": 5.5,
      "tMaxC": 8.5,
-     "windMs": 7.944444444444445
+     "windMs": 7.194444444444444
     },
     {
      "date": "2027-01-02",
@@ -3946,10 +3946,10 @@
      "dataQuality": 76.2,
      "forecastCertainty": 63.6,
      "provenance": "FORECAST",
-     "rainMm": 13,
+     "rainMm": 14.2,
      "tMinC": 7.5,
-     "tMaxC": 10.3,
-     "windMs": 7.833333333333333
+     "tMaxC": 10.1,
+     "windMs": 7.027777777777778
     },
     {
      "date": "2027-01-03",
@@ -3959,10 +3959,10 @@
      "dataQuality": 76.2,
      "forecastCertainty": 53,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": 0.6,
+     "rainMm": 0.2,
+     "tMinC": -0.5,
      "tMaxC": 7.5,
-     "windMs": 7.25
+     "windMs": 7.666666666666667
     },
     {
      "date": "2027-01-04",
@@ -3973,9 +3973,9 @@
      "forecastCertainty": 44.2,
      "provenance": "FORECAST",
      "rainMm": 0,
-     "tMinC": 0.6,
-     "tMaxC": 5.1,
-     "windMs": 5.111111111111111
+     "tMinC": -0.5,
+     "tMaxC": 4.1,
+     "windMs": 6.916666666666666
     },
     {
      "date": "2027-01-05",
@@ -3988,7 +3988,7 @@
      "rainMm": 0,
      "tMinC": 0.4,
      "tMaxC": 7.6,
-     "windMs": 3.5
+     "windMs": 3.6666666666666665
     },
     {
      "date": "2027-01-06",
@@ -4001,7 +4001,7 @@
      "rainMm": 0,
      "tMinC": 2.6,
      "tMaxC": 9.8,
-     "windMs": 1.4166666666666665
+     "windMs": 1.25
     },
     {
      "date": "2027-01-07",
@@ -4011,37 +4011,37 @@
      "dataQuality": 76.2,
      "forecastCertainty": 26.3,
      "provenance": "FORECAST",
-     "rainMm": 0,
-     "tMinC": 3.5,
-     "tMaxC": 7.7,
-     "windMs": 4.111111111111112
+     "rainMm": 0.4,
+     "tMinC": 3.2,
+     "tMaxC": 10.2,
+     "windMs": 6.027777777777778
     }
    ],
    "weather": {
-    "rain24h": 2.3,
-    "rain72h": 6.9733082233569945,
-    "rain7d": 7.421282247466045,
-    "rain14d": 106.1951641534754,
-    "rain26d": 116.08665892221276,
-    "effectiveWaterMm": 88.9,
+    "rain24h": 11.9,
+    "rain72h": 16.573308223356996,
+    "rain7d": 17.021282247466047,
+    "rain14d": 115.79516415347541,
+    "rain26d": 125.68665892221277,
+    "effectiveWaterMm": 98.7,
     "initialDeficitMm": 12.4,
-    "et0_7d": 6.2,
-    "et0_14d": 10.96,
+    "et0_7d": 5.99,
+    "et0_14d": 10.75,
     "tMean20d": 8.13178003984074,
     "tMinWindow": 2.464523222928443,
     "tMaxWindow": 13.066730749008887,
-    "soilTemperatureMean": 8.044642857142858,
-    "soilMoisture": 0.3661666666666667,
-    "vpdMean7d": 0.24279761904761907,
-    "windMean7d": 4.488095238095238,
-    "humidityMean7d": 78.29166666666666
+    "soilTemperatureMean": 8.063095238095238,
+    "soilMoisture": 0.37400000000000005,
+    "vpdMean7d": 0.23601190476190476,
+    "windMean7d": 4.416666666666667,
+    "humidityMean7d": 78.91071428571429
    },
    "positiveFactors": [],
    "negativeFactors": [
     {
      "key": "phenology",
      "label": "Stagione e quota",
-     "contribution": -26.6,
+     "contribution": -26.7,
      "value": "regime autunnale d’alta quota",
      "provenance": "sourced",
      "source": "Letteratura divulgativa e micologica italiana concorde sulla fascia altimetrica: la faggeta fra 900 e 1400 m e' l'habitat classico del porcino autunnale, mentre i porcini estivi si trovavano fra 500 e 700 m e negli ultimi decenni sono saliti di 200-300 m",
@@ -4060,7 +4060,7 @@
      "key": "water",
      "label": "Acqua disponibile nel suolo",
      "contribution": 0,
-     "value": "89 mm efficaci su 116 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 67 mm",
+     "value": "99 mm efficaci su 126 mm caduti in 26 giorni; il terreno partiva secco, quindi il fabbisogno sale a 67 mm",
      "provenance": "sourced",
      "source": "Brejon Lamartiniere E., Hoffman J.I. (2026), Predicting porcini: a decade of sporocarp monitoring reveals the meteorological triggers of Boletus edulis fruiting in central European beech forests. bioRxiv 10.64898/2025.12.12.693895 (preprint, non sottoposto a peer review)",
      "transferabilityCaution": "Studio su una faggeta tedesca, non ancora revisionato: usato solo per l'autunno in quota."
@@ -4113,7 +4113,7 @@
      "key": "penalty.wind",
      "label": "Vento (non applicato)",
      "contribution": 0,
-     "value": "media dei massimi giornalieri, 7 gg: 4.5 m/s",
+     "value": "media dei massimi giornalieri, 7 gg: 4.4 m/s",
      "provenance": "calibrate"
     },
     {
